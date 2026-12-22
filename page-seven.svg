@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 308" width="1120" height="308" role="img" aria-label="岬角站的降水记录上写着零毫米，页边画着一只麻雀。">
+<defs><pattern id="rule" width="1120" height="33" patternUnits="userSpaceOnUse"><path d="M0 32.5H1120" stroke="#bec5b6" opacity=".64"/></pattern></defs>
+<rect width="1120" height="308" rx="8" fill="#f4efdf"/><rect width="1120" height="308" fill="url(#rule)"/>
+<path d="M51 0V308M56 0V308" stroke="#c38b70" opacity=".6"/>
+<g fill="#25463c"><text x="91" y="58" font-size="22" font-family="serif" letter-spacing="4">岬角站　降水簿</text>
+<text x="588" y="58" font-size="20" text-anchor="end" font-family="monospace" letter-spacing="2">1926.12.22</text>
+<path d="M91 67H588" stroke="#25463c" stroke-width="2"/>
+<text x="87" y="198" font-family="Georgia,serif" font-size="117" font-style="italic">0.0<tspan font-size="42"> mm</tspan></text>
+<text x="96" y="258" font-size="16" letter-spacing="4" font-family="monospace">SHEN JIANWEI　 /　 PAGE 07</text></g>
+<g transform="translate(464,155) rotate(-7)" stroke="#a24d2a" fill="none"><rect x="-5" y="-5" width="122" height="52"/><rect width="112" height="42"/><text x="56" y="29" stroke="none" fill="#a24d2a" font-size="22" text-anchor="middle" font-family="serif">第 七 页</text></g>
+<path d="M647 1V306" stroke="#ddd0b8" stroke-dasharray="4 7"/>
+<g transform="translate(654,-23) scale(1.05)"><defs>
+<radialGradient id="belly" cx=".68" cy=".6" r=".68"><stop stop-color="#f8ecd4"/><stop offset=".62" stop-color="#e0cba9"/><stop offset="1" stop-color="#967853"/></radialGradient>
+<linearGradient id="wing" x2=".75" y2="1"><stop stop-color="#bf8051"/><stop offset=".46" stop-color="#8c4d31"/><stop offset="1" stop-color="#4f3a2c"/></linearGradient>
+<pattern id="pencil" width="5" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)"><path d="M1 0v4" stroke="#3f372c" opacity=".35" stroke-width=".8"/></pattern>
+<filter id="grain" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence baseFrequency=".36" numOctaves="3" type="fractalNoise" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="2.6"/></filter>
+</defs>
+<g fill="none" stroke="#494036" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#grain)">
+<path d="M66 257Q186 250 359 261M148 263L302 266M103 252L271 255" opacity=".48"/>
+<path d="M143 170 25 228 113 208 41 233 162 205" fill="#675345"/><path d="M50 222 125 190M61 226 150 195" stroke="#dac19c"/>
+<path d="M195 198l-10 24 13 26-13 7m13-7 22 7m-22-7 7 8M248 212l3 16-11 24-15 3m15-3 25 6m-25-6 7 6" stroke="#755236" stroke-width="3"/>
+<path d="M101 190Q126 154 155 127T201 80C220 34 313 39 318 99Q316 122 300 137Q320 185 282 219L276 216 269 228 260 224 251 233 246 227 235 236 232 229 215 238 211 232 201 235 193 228 187 231Q168 219 125 215L136 209 104 210 116 203 95 200Z" fill="url(#belly)"/>
+<path d="M316 98 354 111 311 120 300 111Z" fill="#534032"/><path d="m311 109 41 2" stroke="#d2b488"/>
+<path d="M181 105Q203 26 279 54Q310 62 318 98Q291 87 271 84Q237 79 181 105" fill="#995734"/>
+<path d="M193 106Q244 70 317 95L310 110 281 114Q252 116 224 104Z" fill="#392f27"/>
+<path d="M211 103Q230 114 248 114L269 107 290 113 302 121 285 134 263 149Q235 141 211 103" fill="#f3e4cb" stroke="#917859"/>
+<path d="M302 106q-17 17-12 29l-15 10 7 9 11-2 5 9 5-23 10-21M236 116q15-10 24 8l-4 11-13-1Z" fill="#3a3129"/>
+<circle cx="287" cy="99" r="9.6" fill="#231f1a" stroke="#a58a63" stroke-width="2.2"/><circle cx="290" cy="96" r="2.9" fill="#fff6da" stroke="none"/>
+<path d="M222 81l15-11m-3 6 18-10m-7 4 13-7m8 4 15 5m-3-5 17 10" stroke="#edbf8a" opacity=".64"/>
+<path d="M227 133Q189 96 149 132Q118 153 86 212L156 204Q211 201 230 174Q241 154 227 133Z" fill="url(#wing)"/>
+<path d="M223 164Q218 185 172 202L87 214 139 173 154 183Z" fill="#43372c"/>
+<path d="m106 208 60-23m-47 22 65-21m-35 16 43-17M134 165q37 34 92-5M151 144q38 31 75 0" stroke="#e4c299" stroke-width="3"/>
+<path d="m129 168 22-22-6 15 16-17-4 19 21-8-5 14 23-8-8 14m-26-42 18 15 21-11-6 13 21-16" stroke-width="3" opacity=".9"/>
+<path d="M98 205Q161 94 224 132L203 167Z" fill="url(#pencil)" stroke="none"/>
+<path d="M294 178l-9 20-1-8m-8 0-8 23-3-13m-4 4-9 15 1-10m-15-8-8 21 1-10m-8-9-10 18 1-10m-17-6 1 14 8-15m-28 3 9 11 1-8m98-43 1 11 5-9" stroke="#82664a" opacity=".77"/>
+<path d="M315 162q-10 17-2 19 8 1 2-19Zm-44 73q-8 10 0 11 5-2 0-11Z" fill="#acc8c0" stroke="#6d8279"/>
+<path d="M283 262q26-4 52 0m-22 5 23-1m-174-5 39 3" stroke="#51675e" opacity=".54"/>
+</g></g></svg>
